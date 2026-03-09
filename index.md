@@ -4,7 +4,7 @@ This is my professional ePortfolio that showcases artifacts and projects from my
 
 ## Featured Work
 - Database Development,
-- Algorithms and Data Structures, and
+- Algorithms/Data Structures, and
 - Software Engineering Projects.
 
-There will be more project explanations and artifacts added throughout the CS 499 capstone course.
+More project explanations and artifacts will be added throughout the CS-499 capstone course.
